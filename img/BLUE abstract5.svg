@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="500px" height="500px" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g><path style="opacity:0.996" fill="#015edf" d="M -0.5,-0.5 C 166.167,-0.5 332.833,-0.5 499.5,-0.5C 499.5,7.5 499.5,15.5 499.5,23.5C 496.914,63.5288 488.414,103.529 474,143.5C 460.488,175.535 444.155,205.868 425,234.5C 369.095,313.893 299.928,379.393 217.5,431C 197.431,443.201 176.431,453.535 154.5,462C 128.213,470.155 101.879,478.155 75.5,486C 50.4509,491.341 25.1175,495.508 -0.5,498.5C -0.5,332.167 -0.5,165.833 -0.5,-0.5 Z"/></g>
+</svg>

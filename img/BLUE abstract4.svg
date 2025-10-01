@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns="http://www.w3.org/2000/svg" version="1.1" width="500px" height="500px" style="shape-rendering:geometricPrecision; text-rendering:geometricPrecision; image-rendering:optimizeQuality; fill-rule:evenodd; clip-rule:evenodd" xmlns:xlink="http://www.w3.org/1999/xlink">
+<g><path style="opacity:0.996" fill="#015edf" d="M -0.5,-0.5 C 156.167,-0.5 312.833,-0.5 469.5,-0.5C 449.813,57.2071 422.979,111.207 389,161.5C 382.71,170.289 375.877,178.622 368.5,186.5C 364.167,186.167 362.167,188.167 362.5,192.5C 339.833,214.504 312.833,228.671 281.5,235C 253.471,238.07 225.471,241.403 197.5,245C 164.306,249.399 132.973,259.399 103.5,275C 76.73,292.439 57.23,315.939 45,345.5C 41.0711,354.953 37.7377,364.62 35,374.5C 29.136,399.623 22.8027,424.623 16,449.5C 11.745,463.786 6.24503,477.453 -0.5,490.5C -0.5,326.833 -0.5,163.167 -0.5,-0.5 Z"/></g>
+<g><path style="opacity:1" fill="#134fea" d="M 368.5,186.5 C 366.833,188.833 364.833,190.833 362.5,192.5C 362.167,188.167 364.167,186.167 368.5,186.5 Z"/></g>
+</svg>
